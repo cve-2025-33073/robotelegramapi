@@ -4,7 +4,7 @@ import requests
 import sys
 
 # Substitua abaixo o codigo pelo código do seu BOT no Telegram:
-APIKEY = "1814387175:AAFegaS5B8Hb5kMVdTZ8xScq-o39XqRr4EU"
+APIKEY = "1814382424:AA3345674654657356743567435"
 modo = ""
 texto = ""
 
